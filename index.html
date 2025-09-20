@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mane'a The Salon</title>
+    <link rel="stylesheet" href="./BeautySaloon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   
+<header class="main-header">
+    <div class="header-container">
+        <div class="logo">
+            <img src="img/logo.png" alt="Manea The Salon Logo">
+        </div>
+
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#" class="active">Home</a>
+            <a href="#">About us</a>
+            <a href="#">Services</a>
+            <a href="#">Franchise</a>
+            <a href="#">Academy</a>
+            <a href="#">Product</a>
+            <a href="#">Blog</a>
+            <a href="#">Partners</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#" class="store-locator-btn">
+                STORE LOCATOR
+            </a>
+            <a href="#" class="login-btn">
+                <i class="fa fa-user"></i> Login
+            </a>
+        </div>
+        <div class="mobile-actions">
+            <a href="#" class="login-btn">
+                <i class="fa fa-user"></i> Login
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+        
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function () {
+    navMenu.classList.toggle("show-menu");
+    menuToggle.classList.toggle("active"); 
+});
+
+</script>
+
+    <section class="hero">
+    <img src="img/banner.avif" alt="Salon Banner" class="banner-img">
+    <div class="overlay">
+        <div class="hero-content">
+            <p>Save Your Time!</p>
+            <h1>Ultimate Salon Experience</h1>
+            <button class="book-btn">BOOK AN APPOINTMENT</button>
+        </div>
+    </div>
+</section>
+
+<section class="services-section">
+    <h2 class="services-title">OUR SERVICES</h2>
+    <p class="services-subtitle">We excel at premium hair care &amp; skin care!</p>
+    <div class="services-container">
+        <div class="service-card">
+            <img src="img/styling.png" alt="Styling">
+            <h3>Styling</h3>
+        </div>
+    
+    <div class="services-container">
+        <div class="service-card">
+            <img src="img/colour.png" alt="Colouring">
+            <h3>COLOURING</h3>
+        </div>
+        <div class="service-card">
+            <img src="img/haircut.png" alt="Hair Treatment">
+            <h3>HAIR TREATMENT</h3>
+        </div>
+        <div class="service-card">
+            <img src="img/hair wash.png" alt="Hair Care">
+            <h3>HAIR CARE</h3>
+        </div>
+        <div class="service-card">
+            <img src="img/skincare.png" alt="Skin Care">
+            <h3>SKIN CARE</h3>
+        </div>
+        <div class="service-card">
+            <img src="img/bodycare.avif" alt="Body Care">
+            <h3>BODY CARE</h3>
+        </div>
+        <div class="service-card">
+            <img src="img/makeup.png" alt="Makeup">
+            <h3>MAKEUP</h3>
+        </div>
+        <div class="services-container">
+        <div class="service-card">
+            <img src="img/eyebrows.png" alt="Eyebrows">
+            <h3>Eyebrows</h3>
+        </div>
+    </div>
+</section>
+<section class="about-section">
+    <div class="about-text">
+        <h2>ABOUT US</h2>
+        <p>
+            Mane’a The Salon is the <strong>Finest Unisex Salon chain</strong> in India Mane’a is known for its premium hairstyle and beauty care offering cutting-edge, creative styles to a discerning clientele.
+        </p>
+        <p>
+            Established in the Year 2004, Mane’a emerged as a leader to give Client-Centric and Market Focused Hair &amp; Skin Solutions.
+        </p>
+        <a href="#" class="read-more-btn">READ MORE</a>
+    </div>
+
+    <div class="about-image">
+        <img src="img/saloon.avif" alt="Salon Interior">
+    </div>
+</section>
+
+<section class="booking-hours">
+    <div class="booking-left">
+        <div class="image-container">
+            <img src="img/Book an appointment.avif" alt="Book Appointment">
+            <div class="booking-text">
+                <h2>Hey, click here to book an appointment</h2>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="booking-right">
+        <h3>Opening Hours</h3>
+        <ul>
+            <li><span>Monday</span><span>9am - 9pm</span></li>
+            <li><span>Tuesday</span><span>9am - 9pm</span></li>
+            <li><span>Wednesday</span><span>9am - 9pm</span></li>
+            <li><span>Thursday</span><span>9am - 9pm</span></li>
+            <li><span>Friday</span><span>9am - 9pm</span></li>
+            <li><span>Saturday</span><span>9am - 9pm</span></li>
+            <li><span>Sunday</span><span>9am - 9pm</span></li>
+        </ul>
+    </div>
+</section>
+<section class="special-features">
+        <h2>7 SPECIAL FEATURES</h2>
+        <div class="features-container">
+            <div class="feature-item">
+                <img src="img/parking.png" alt="Free Parking">
+                <p>Free<br>Parking</p>
+            </div>
+            <div class="feature-item">
+                <img src="img/taxi.png" alt="Taxi Service">
+                <p>Taxi<br>Service</p>
+            </div>
+            <div class="feature-item">
+                <img src="img/gift vochar.png" alt="Gift Vouchers">
+                <p>Individual<br>Gift Vouchers</p>
+            </div>
+            <div class="feature-item">
+                <img src="img/wifi.png" alt="Free Wi-Fi">
+                <p>Free<br>Wi-Fi</p>
+            </div>
+            <div class="feature-item">
+                <img src="img/online appointement .png" alt="Online Appointment Booking">
+                <p>Online Appointment<br>Booking</p>
+            </div>
+            <div class="feature-item">
+                <img src="img/consulatation.png" alt="Free Consultation">
+                <p>Free<br>Consultation</p>
+            </div>
+            <div class="feature-item">
+                <img src="img/time.png" alt="Attractive Opening Hours">
+                <p>Attractive<br>Opening Hours</p>
+            </div>
+        </div>
+    </section>
+
+<section class="salons-section">
+    <h2 class="salons-title">OUR SALONS</h2>
+    <p class="salons-subtitle">Take a peek at a title sample of what we do best</p>
+
+    <div class="salons-gallery">
+        <div class="salon-card">
+            <img src="img/salon1.png" alt="Salon 1">
+        </div>
+        <div class="salon-card">
+            <img src="img/salon2.png" alt="Salon 2">
+        </div>
+        <div class="salon-card">
+            <img src="img/salon3.png" alt="Salon 3">
+        </div>
+    </div>
+</section>
+<!-- 
+<section class="franchise-banner">
+    <div class="overlay"></div>
+    <div class="franchise-content">
+        <h2>FOR FRANCHISE ENQUIRIES</h2>
+        <a href="#" class="franchise-btn">CLICK HERE</a>
+    </div>
+</section> -->
+<section class="partners-section">
+    <h2>OUR PARTNERS</h2>
+    <div class="partners-logos">
+        <img src="img/image1.avif" alt="L'Oreal Professionnel">
+        <img src="img/image2.avif" alt="Kerastase Paris">
+        <img src="img/image3.avif" alt="Olaplex">
+        <img src="img/img4.avif" alt="QOD Professional">
+        <img src="img/img5.avif" alt="Wahl Professional">
+        <img src="img/img6.avif" alt="Dermalogica">
+        <img src="img/img7.avif" alt="Skinora">
+        <img src="img/img8.avif" alt="Casmara">
+        <img src="img/image9.avif" alt="La Crown">
+        <img src="img/img10.avif" alt="Lotus Professional">
+        <img src="img/img11.avif" alt="Kryolan Professional">
+        <img src="img/img12.avif" alt="MAC">
+    </div>
+</section>
+
+<section class="media-section">
+  <h2>WE LOVE MEDIA-TING</h2>
+  <div class="media-grid">
+    <div class="media-card">
+      <img src="img/insta.png" alt="Instagram">
+      <h3>Instagram</h3>
+      <p>Creating buzz through stories and posts</p>
+    </div>
+    <div class="media-card">
+      <img src="img/discord.png" alt="Discord">
+      <h3>Discord</h3>
+      <p>Sparking conversations and spreading the word</p>
+    </div>
+    <div class="media-card">
+      <img src="img/telegram.png" alt="Telegram">
+      <h3>Telegram</h3>
+      <p>Sharing seasonal Hair &amp; Skin Care routines</p>
+    </div>
+    <div class="media-card">
+      <img src="img/influencer.png" alt="Influencers">
+      <h3>Influencers</h3>
+      <p>Leveraging our creator community’s followers</p>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-top">
+    <img src="img/logo3.png" alt="Manea The Salon" class="footer-logo">
+    <h3>Manea Salon and Spa Units (P) Limited</h3>
+    <p class="address">
+      Corporate Office:<br>
+      Park View Estate, 1st Floor, Road No. 2, Banjara Hills, Hyderabad, Telangana, India 500034
+    </p>
+    <p class="contact">
+      Phone: +91-9160 57 6969, 9160 14 6969<br>
+      Email: hq@maneathesalon.com
+    </p>
+    <div class="social-icons">
+      <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="img/linkdin.png" alt="LinkedIn"></a>
+      <a href="#"><img src="img/fb.png" alt="Facebook"></a>
+      <a href="#"><img src="img/x.png" alt="X"></a>
+      <a href="#"><img src="img/u tube.png" alt="YouTube"></a>
+    </div>
+  </div>
+
+  <hr class="footer-divider">
+
+  <div class="footer-links">
+    <ul>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">Our Salons</a></li>
+      <li><a href="#">Academy</a></li>
+      <li><a href="#">Life @mane'a</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Our Services</a></li>
+      <li><a href="#">Book an Appointment</a></li>
+      <li><a href="#">Packages</a></li>
+      <li><a href="#">Membership</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Our Partners</a></li>
+      <li><a href="#">Franchise</a></li>
+      <li><a href="#">Contact us</a></li>
+      <li><a href="#">Media</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">Pricing</a></li>
+      <li><a href="#">Shipping</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Returns & Refund Policy</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Cancellation Policy</a></li>
+      <li><a href="#">Payment Modes</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Manea | All Rights Reserved | Made with <span>💗</span></p>
+  </div>
+</footer>
