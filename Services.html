@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Mane'a The Salon</title>
+    <link rel="stylesheet" href="./BeautySaloon.css">
+</head>
+<body>
+    <header class="main-header">
+    <div class="header-container">
+        <div class="logo">
+            <img src="img/logo.png" alt="Manea The Salon Logo">
+        </div>
+
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="./index.html" class="active">Home</a>
+            <a href="./Aboutus.html">About us</a>
+            <a href="./Services.html">Services</a>
+            <a href="./Products.html">Product</a>
+            <a href="./Contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#" class="store-locator-btn">
+                STORE LOCATOR
+            </a>
+            <a href="./Login.html" class="login-btn">
+                <i class="fa fa-user"></i> Login
+            </a>
+        </div>
+        <div class="mobile-actions">
+            <a href="./Login.html" class="login-btn">
+                <i class="fa fa-user"></i> Login
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function () {
+    navMenu.classList.toggle("show-menu");
+    menuToggle.classList.toggle("active"); 
+});
+
+</script>
+
+<section class="services-section">
+  <h2 class="services-title">OUR SERVICES</h2>
+  <p class="services-subtitle">We excel at premium hair care &amp; skin care!</p>
+
+  <div class="services-container">
+    <div class="service-card">
+      <img src="img/styling.png" alt="Styling">
+      <h3>STYLING</h3>
+    </div>
+    <div class="service-card">
+      <img src="img/colour.png" alt="Colouring">
+      <h3>COLOURING</h3>
+    </div>
+    <div class="service-card">
+      <img src="img/haircut.png" alt="Hair Treatment">
+      <h3>HAIR TREATMENT</h3>
+    </div>
+    <div class="service-card">
+      <img src="img/hair wash.png" alt="Hair Care">
+      <h3>HAIR CARE</h3>
+    </div>
+    <div class="service-card">
+      <img src="img/skincare.png" alt="Skin Care">
+      <h3>SKIN CARE</h3>
+    </div>
+    <div class="service-card">
+      <img src="img/bodycare.avif" alt="Body Care">
+      <h3>BODY CARE</h3>
+    </div>
+    <div class="service-card">
+      <img src="img/makeup.png" alt="Makeup">
+      <h3>MAKEUP</h3>
+    </div>
+    <div class="service-card">
+      <img src="img/eyebrows.png" alt="Eyebrows">
+      <h3>EYE BROWS</h3>
+    </div>
+  </div>
+</section>
+
+
+<!-- MEN'S SECTION -->
+  <section class="services-section men-section">
+    <h2 class="section-title">MEN’S</h2>
+    <ul class="service-list">
+      <li>Basic Haircut</li>
+      <li>Advanced Haircut</li>
+      <li>Kids Haircut (U-12)</li>
+      <li>Head Shave</li>
+      <li>Beard Styling</li>
+      <li>Wash & Blastdry</li>
+    </ul>
+  </section>
+  <!-- WOMEN'S SECTION -->
+  <section class="services-section women-section">
+    <h2 class="section-title">WOMEN’S</h2>
+    <ul class="service-list">
+      <li>Basic Haircut</li>
+      <li>Advanced Haircut</li>
+      <li>Fringe Cut</li>
+      <li>Blow Dry</li>
+      <li>Ironing</li>
+      <li>Tonging</li>
+      <li>Styling</li>
+      <li>Split Ends Cut</li>
+      <li>Kids Haircut (U-12)</li>
+      <li>Wash & Blastdry</li>
+    </ul>
+  </section>
+  <footer class="our-services-footer">
+    <h3>OUR SERVICES</h3>
+    <p>We excel at premium hair care & skincare!</p>
+  </footer>
+<footer class="footer">
+  <div class="footer-top">
+    <img src="img/logo.png" alt="Manea The Salon Logo" class="footer-logo">
+    <h3>Manea Salon and Spa Units (P) Limited</h3>
+    <p class="address">
+      Corporate Office:<br>
+      Park View Estate, 1st Floor, Road No. 2, Banjara Hills, Hyderabad, Telangana, India 500034
+    </p>
+    <p class="contact">
+      Phone: +91-9160 57 6969, 9160 14 6969<br>
+      Email: hq@maneathesalon.com
+    </p>
+    <div class="social-icons">
+      <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="img/linkdin.png" alt="LinkedIn"></a>
+      <a href="#"><img src="img/fb.png" alt="Facebook"></a>
+      <a href="#"><img src="img/x.png" alt="X"></a>
+      <a href="#"><img src="img/u tube.png" alt="YouTube"></a>
+    </div>
+  </div>
+
+  <hr class="footer-divider">
+
+  <div class="footer-links">
+    <ul>
+      <li><a href="./Aboutus.html">About us</a></li>
+      <li><a href="./Services.html">Our Salons</a></li>
+      <li><a href="#">Academy</a></li>
+      <li><a href="#">Life @mane'a</a></li>
+    </ul>
+    <ul>
+      <li><a href="./Services.html">Our Services</a></li>
+      <li><a href="#">Book an Appointment</a></li>
+      <li><a href="#">Packages</a></li>
+      <li><a href="#">Membership</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Our Partners</a></li>
+      <li><a href="#">Franchise</a></li>
+      <li><a href="#">Contact us</a></li>
+      <li><a href="#">Media</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">Pricing</a></li>
+      <li><a href="#">Shipping</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Returns & Refund Policy</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Cancellation Policy</a></li>
+      <li><a href="#">Payment Modes</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Manea | All Rights Reserved | Made with <span>💗</span></p>
+  </div>
+</footer>
+</body>
+</html>

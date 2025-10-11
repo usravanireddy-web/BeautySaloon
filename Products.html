@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="./BeautySaloon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+    <div class="header-container">
+        <div class="logo">
+            <img src="img/logo.png" alt="Manea The Salon Logo">
+        </div>
+
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="./index.html" class="active">Home</a>
+            <a href="./Aboutus.html">About us</a>
+            <a href="./Services.html">Services</a>
+            <a href="./Products.html">Product</a>
+            <a href="./Contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#" class="store-locator-btn">
+                STORE LOCATOR
+            </a>
+            <a href="./Login.html" class="login-btn">
+                <i class="fa fa-user"></i> Login
+            </a>
+        </div>
+        <div class="mobile-actions">
+            <a href="./Login.html" class="login-btn">
+                <i class="fa fa-user"></i> Login
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+        
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", function () {
+    navMenu.classList.toggle("show-menu");
+    menuToggle.classList.toggle("active"); 
+});
+
+</script>
+<!-- PAGE BANNER -->
+  <section class="top-banner">
+      <h2>Our Products</h2>
+      <p>Discover premium hair care & beauty essentials</p>
+    </div>
+  </section>
+
+  <!-- PRODUCT SECTION -->
+  <section class="products-section">
+    <h2 class="section-heading">Featured Hair Care Brands</h2>
+    <p class="section-subtitle">Nourish. Protect. Shine.</p>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="./img/kriesty.png" alt="Kerastase Products" />
+        <h3>Kérastase</h3>
+        <p>Luxury hair care for strong, beautiful hair.</p>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+     <div class="product-card">
+        <img src="./img/loreal.png" alt="L'Oréal Professionnel" />
+        <h3>L'Oréal Professionnel</h3>
+        <p>Innovative professional solutions for all hair types.</p>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+
+      <div class="product-card">
+        <img src="./img/nurishing.png" alt="Karité Products" />
+        <h3>Karité</h3>
+        <p>Shea butter-powered care for smooth, soft hair.</p>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+
+      <div class="product-card">
+        <img src="./img/Matrix .png" alt="Matrix" />
+        <h3>Matrix</h3>
+        <p>Salon-quality results for everyday confidence.</p>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+  </section>
+<footer class="footer">
+  <div class="footer-top">
+    <img src="img/logo.png" alt="Manea The Salon Logo" class="footer-logo">
+    <h3>Manea Salon and Spa Units (P) Limited</h3>
+    <p class="address">
+      Corporate Office:<br>
+      Park View Estate, 1st Floor, Road No. 2, Banjara Hills, Hyderabad, Telangana, India 500034
+    </p>
+    <p class="contact">
+      Phone: +91-9160 57 6969, 9160 14 6969<br>
+      Email: hq@maneathesalon.com
+    </p>
+    <div class="social-icons">
+      <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="img/linkdin.png" alt="LinkedIn"></a>
+      <a href="#"><img src="img/fb.png" alt="Facebook"></a>
+      <a href="#"><img src="img/x.png" alt="X"></a>
+      <a href="#"><img src="img/u tube.png" alt="YouTube"></a>
+    </div>
+  </div>
+
+  <hr class="footer-divider">
+
+  <div class="footer-links">
+    <ul>
+      <li><a href="./Aboutus.html">About us</a></li>
+      <li><a href="./Services.html">Our Salons</a></li>
+      <li><a href="#">Academy</a></li>
+      <li><a href="#">Life @mane'a</a></li>
+    </ul>
+    <ul>
+      <li><a href="./Services.html">Our Services</a></li>
+      <li><a href="#">Book an Appointment</a></li>
+      <li><a href="#">Packages</a></li>
+      <li><a href="#">Membership</a></li>
+    </ul>
+    <ul>
+      <li><a href="./Products.html">Our Partners</a></li>
+      <li><a href="#">Franchise</a></li>
+      <li><a href="#">Contact us</a></li>
+      <li><a href="#">Media</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">Pricing</a></li>
+      <li><a href="#">Shipping</a></li>
+    </ul>
+    <ul>
+      <li><a href="#">Returns & Refund Policy</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Cancellation Policy</a></li>
+      <li><a href="#">Payment Modes</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Manea | All Rights Reserved | Made with <span>💗</span></p>
+  </div>
+</footer>
+</body>
+</html>
+
